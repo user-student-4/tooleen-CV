@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toleen Mohammed | Personal CV</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --ink: #1e302d;
+  --green: #315b50;
+  --sage: #dce6df;
+  --cream: #f7f6f1;
+  --muted: #78847e;
+  --line: #e4e8e2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: 'DM Sans', Arial, sans-serif; line-height: 1.7; }
+
+.hero { min-height: 540px; background: var(--cream); padding: 28px max(7%, calc((100% - 1120px)/2)); position: relative; overflow: hidden; }
+.hero:after { content: ''; position: absolute; width: 430px; height: 430px; border: 1px solid #d9e2da; border-radius: 50%; right: -100px; bottom: -210px; box-shadow: 0 0 0 55px rgba(138, 166, 150, .06); }
+.nav { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+.brand { font-family: 'Playfair Display', Georgia, serif; font-size: 27px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand span, h2 span, h1 span, .project-card h3 span { color: #8aa696; }
+.nav-links { display: flex; gap: 27px; }
+.nav-links a { color: #52635b; text-decoration: none; font-size: 13px; }
+.nav-links a:hover, .contact-row a:hover { color: #8aa696; }
+.intro { max-width: 680px; padding: 105px 0 75px; position: relative; z-index: 1; }
+.eyebrow { color: var(--green); font-size: 11px; letter-spacing: 2.4px; font-weight: 700; }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; }
+h1 { font-size: clamp(48px, 7vw, 76px); margin: 12px 0 18px; letter-spacing: -2px; }
+.intro-text { max-width: 520px; color: #66756d; font-size: 16px; }
+.button { display: inline-flex; gap: 22px; align-items: center; background: var(--green); color: white; text-decoration: none; padding: 12px 20px; margin-top: 18px; font-size: 13px; font-weight: 600; }
+.hero-note { position: absolute; bottom: 25px; left: max(7%, calc((100% - 1120px)/2)); color: #8a968f; font-size: 10px; letter-spacing: 2px; }
+
+main { max-width: 1120px; margin: auto; padding: 10px 7%; }
+.section { display: grid; grid-template-columns: 190px 1fr; gap: 45px; padding: 72px 0; border-bottom: 1px solid var(--line); }
+.section-label { color: #8a9b90; font-size: 11px; letter-spacing: 1.7px; font-weight: 700; padding-top: 10px; }
+h2 { font-size: 34px; margin: 0 0 25px; }
+.content > p, .about p { max-width: 700px; color: #65736c; }
+
+.card { border: 1px solid var(--line); padding: 25px 28px; background: #fff; }
+.card h3, .project-card h3 { font-size: 21px; margin: 0; }
+.card p { color: #65736c; margin: 10px 0 0; }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.tag { background: var(--sage); color: var(--green); font-size: 10px; padding: 5px 10px; white-space: nowrap; }
+.muted, .hint { color: var(--muted) !important; font-size: 13px; }
+.course-item + .course-item { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.skill { border: 1px solid var(--line); padding: 18px; font-weight: 700; }
+.skill small { display: block; color: var(--muted); font-weight: 400; font-size: 11px; margin-top: 5px; }
+.hint { margin-top: 15px; }
+
+.project-card { display: grid; grid-template-columns: 65px 1fr; gap: 20px; padding: 28px; background: var(--cream); }
+.project-number { font-family: 'Playfair Display', Georgia, serif; font-size: 30px; color: #9caf9f; }
+.project-card p:not(.eyebrow) { color: #65736c; max-width: 650px; }
+.project-tags { display: flex; gap: 9px; flex-wrap: wrap; }
+.project-tags span { border: 1px solid #dce4dd; padding: 4px 10px; color: #64756b; font-size: 10px; }
+
+.contact { border-bottom: 0; }
+.contact-row { display: flex; justify-content: space-between; max-width: 560px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.contact-row span { color: var(--muted); }
+.contact-row a { color: var(--green); text-decoration: none; }
+
+footer { background: var(--ink); color: #e9eee9; padding: 23px 7%; display: flex; justify-content: space-between; font-size: 11px; }
+footer span { color: #aebbb2; }
+
+@media (max-width: 700px) {
+  .hero { min-height: 500px; padding-left: 6%; padding-right: 6%; }
+  .nav { align-items: flex-start; }
+  .nav-links { gap: 10px; flex-wrap: wrap; justify-content: flex-end; max-width: 75%; }
+  .nav-links a { font-size: 11px; }
+  .intro { padding-top: 100px; }
+  .section { grid-template-columns: 1fr; gap: 12px; padding: 48px 0; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .card-top { align-items: flex-start; flex-direction: column; }
+  footer { gap: 10px; flex-direction: column; }
+}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#home">TM<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <section class="intro" id="home">
+      <p class="eyebrow">COMPUTER SCIENCE STUDENT</p>
+      <h1>Toleen <span>Mohammed</span></h1>
+      <p class="intro-text">A motivated Computer Science student interested in web development,
+      problem solving, and creating useful digital experiences.</p>
+      <a class="button" href="#contact">Get in touch <span>→</span></a>
+    </section>
+    <div class="hero-note">PERSONAL PORTFOLIO &nbsp; / &nbsp; 2026</div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div>
+        <h2>A little about me<span>.</span></h2>
+        <p>I am a Computer Science student at the University of Bisha. I enjoy learning
+        new technologies and applying my knowledge to practical projects. I am
+        continuously developing my technical and communication skills and looking
+        forward to gaining experience in the technology field.</p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-label">02 / EDUCATION</div>
+      <div class="content">
+        <h2>Education<span>.</span></h2>
+        <div class="card">
+          <div class="card-top"><h3>Bachelor's Degree in Computer Science</h3><span class="tag">Undergraduate</span></div>
+          <p class="muted">University of Bisha · Saudi Arabia</p>
+          <p>Studying core computing concepts, programming, databases, and web technologies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-label">03 / SKILLS</div>
+      <div class="content">
+        <h2>Technical skills<span>.</span></h2>
+        <div class="skills-grid">
+          <div class="skill">HTML5 <small>Web structure</small></div>
+          <div class="skill">CSS3 <small>Web styling</small></div>
+          <div class="skill">Java <small>Programming basics</small></div>
+          <div class="skill">C++ <small>Programming basics</small></div>
+          <div class="skill">SQL <small>Database queries</small></div>
+          <div class="skill">Problem Solving <small>Analytical thinking</small></div>
+        </div>
+        <p class="hint">Technical skills and foundational knowledge.</p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-label">04 / PROJECTS</div>
+      <div class="content">
+        <h2>Selected project<span>.</span></h2>
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <div>
+            <p class="eyebrow">GRADUATION PROJECT</p>
+            <h3>Masar <span>مسار</span></h3>
+            <p>Masar is my graduation project for completing my Bachelor's degree in Computer Science.</p>
+            <div class="project-tags"><span>Team Project</span><span>Computer Science</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-label">05 / COURSES</div>
+      <div class="content">
+        <h2>Courses &amp; certificates<span>.</span></h2>
+        <div class="card">
+          <div class="course-item">
+            <h3>Forensic Accounting Training Camp</h3>
+            <p class="muted">King Saud University</p>
+          </div>
+          <div class="course-item">
+            <h3>Artificial Intelligence Concepts and Advanced Applications</h3>
+            <p class="muted">Training Course</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-label">06 / CONTACT</div>
+      <div class="content">
+        <h2>Let's connect<span>.</span></h2>
+        <p>Feel free to contact me for academic or professional opportunities.</p>
+        <div class="contact-row"><span>Email</span><a href="mailto:toleen.mohammed@example.com">toleen.mohammed@example.com</a></div>
+        <div class="contact-row"><span>Phone Number</span><strong>0558124838</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Toleen Mohammed <span>Designed with HTML &amp; CSS</span></footer>
+</body>
+</html>
